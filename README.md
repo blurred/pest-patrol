@@ -1,6 +1,3 @@
-# pest-patrol
-A 60-second shooting gallery game made with AI help.
-
 # Pest Patrol
 
 Pest Patrol is a browser-based shooting gallery game where you shoo cartoon mosquitoes out of a sari-sari store before closing time.
